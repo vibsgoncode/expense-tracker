@@ -17,14 +17,16 @@ int main()
     {
         int sum = 0;
         cout<<"1.ADD  2.LIST  3.EXIT \n";
-        cin>>choice;
+        if(!(cin>>choice))
+        break;
         switch(choice)
         {
         case 1:
         cout<<"product name: ";
         getline( cin>>ws , x.product);
         cout<<"amount: ";
-        cin>>x.price;
+        if(!(cin>>x.price))
+        return 1;
         global.push_back(x);
         break;
 
